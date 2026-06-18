@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+pro/
+
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE local configurations
+.vscode/
+.idea/
+
+# Local data stream (optional: if you want python to generate this fresh every time for others)
+# frontend/js/data-stream.js

@@ -1,0 +1,6 @@
+{
+  "sectors": ["Systems", "Web Dev"],
+  "groups": ["Operating Systems", "Infrastructure"],
+  "markets": ["Linux", "Mac", "PC"],
+  "environments": ["Online", "Offline"]
+}

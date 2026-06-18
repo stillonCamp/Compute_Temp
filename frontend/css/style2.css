@@ -1,0 +1,93 @@
+:root {
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --accent-color: #007acc;
+    --border-color: #e0e0e0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.site-header, .site-footer {
+    background-color: #111;
+    color: #fff;
+    padding: 1rem 2rem;
+    text-align: center;
+}
+
+.logo {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.app-container {
+    display: flex;
+    min-height: calc(100vh - 140px);
+}
+
+/* Sidebar Slicers Layout */
+.sidebar {
+    width: 250px;
+    background-color: var(--card-bg);
+    border-right: 1px solid var(--border-color);
+    padding: 2rem;
+}
+
+.filter-group {
+    margin-bottom: 1.5rem;
+}
+
+.filter-group h4 {
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.filter-item {
+    display: block;
+    margin-bottom: 0.4rem;
+    cursor: pointer;
+}
+
+/* Content Grid Area */
+.content-area {
+    flex: 1;
+    padding: 2rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.manual-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.manual-card h3 {
+    margin-top: 0;
+    color: var(--accent-color);
+}
+
+.tag {
+    display: inline-block;
+    background: #e1f0fa;
+    color: var(--accent-color);
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    margin-right: 0.3rem;
+    margin-top: 0.5rem;
+}
